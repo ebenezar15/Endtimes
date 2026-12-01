@@ -12,6 +12,7 @@ import { QAExplorer } from '../components/qa/QAExplorer'
 import { Sources } from '../components/Sources'
 import { Flow } from '../components/studies/Debate'
 import { ProgressBar, Section } from '../components/studies/Section'
+import { LakeOfFire } from '../components/warnings/LakeOfFire'
 import { CaseChain, DaysLine, EchoMap, HinnomMap, MisreadCards, TeachingCards } from '../components/warnings/parts'
 import { t } from '../lib/i18n'
 import { refLabel } from '../lib/refLabel'
@@ -77,6 +78,9 @@ export default function Warnings() {
       </Section>
       <Section id="hinnom" title={t('Gehenna: the valley beside Jerusalem')} lede={t('Tap the numbers to follow the Valley of Hinnom from boundary line to Valley of Slaughter.')}>
         <HinnomMap items={s.hinnom} />
+      </Section>
+      <Section id="lake" title={t('The lake of fire: what is it for?')} lede={t('What Revelation says is thrown in, the list of 21:8 read against the whole book, how Scripture uses fire, three readings Christians hold, and a gospel of identity, not only destination.')}>
+        <LakeOfFire />
       </Section>
       <Section id="misread" title={t('Warnings often applied to the afterlife')} lede={t('Switch each card from the usual reading to the reading in its setting, with the clues. Coloured by whether it points to AD 70, the final judgement, or both.')}>
         <MisreadCards items={s.misread} />

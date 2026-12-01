@@ -2,6 +2,7 @@ import { refLabel } from '../lib/refLabel'
 import { KeyIdeas } from '../components/studies/KeyIdeas'
 import { KEY_IDEAS } from '../components/studies/keyIdeasData'
 import { StudyMap } from '../components/StudyMap'
+import { DeepDives } from '../components/DeepDives'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -9,6 +10,7 @@ import type { JosephusStory } from '../content/schema'
 import { Gloss, Prose } from '../components/Gloss'
 import { Icon } from '../components/Icon'
 import { Sources } from '../components/Sources'
+import { WindowOfEscape } from '../components/josephus/WindowOfEscape'
 import { JerusalemMap } from '../components/studies/JerusalemMap'
 import { PortentIcon } from '../components/studies/Portent'
 import { ProgressBar, Section } from '../components/studies/Section'
@@ -206,6 +208,9 @@ export default function Josephus() {
       <Section id="story" title={t('The war, scene by scene')} lede={t('Scroll through the story. The map follows: Roman camps appear, walls fall, the siege wall closes round the city and the temple burns.')}>
         <Story scenes={scenes} />
       </Section>
+      <Section id="escape" title={t('Surrounded, yet they escaped')} lede={t('How could believers flee a city “surrounded by armies”? Two sieges were lifted before the last one closed. Play the map.')}>
+        <WindowOfEscape />
+      </Section>
 
       <Section id="portents" title={t('Omens before the fall')} lede={t('Josephus lists signs that he says the people misread. Tap a card to read his words.')}>
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -269,6 +274,7 @@ export default function Josephus() {
         <Numbers items={j.numbers} />
       </Section>
 
+      <DeepDives topic="josephus" />
       <Section id="reading" title={t('Reading Josephus well')} lede={t('He was there, but he was not neutral.')}>
         <ul className="grid gap-3 md:grid-cols-2">
           {j.caveats.map((c, i) => (

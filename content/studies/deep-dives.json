@@ -1,6 +1,150 @@
 {
  "dives": [
   {
+   "id": "lake-of-fire",
+   "topics": [
+    "warnings",
+    "judgments",
+    "claims"
+   ],
+   "title": "The lake of fire: what does Revelation say it is for?",
+   "question": "Is the lake of fire mainly a picture of people tormented for ever, or of the end of everything that opposes God?",
+   "steps": [
+    {
+     "title": "The powers go first",
+     "text": "The beast and the false prophet are thrown in first, then the devil, then death and Hades themselves.",
+     "refs": [
+      "Revelation 19:20",
+      "Revelation 20:10, 14"
+     ]
+    },
+    {
+     "title": "People are named too",
+     "text": "Anyone not found in the book of life is thrown in, and the list of 21:8 has its part there. The popular claim that no people are mentioned is not right.",
+     "refs": [
+      "Revelation 20:15",
+      "Revelation 21:8"
+     ]
+    },
+    {
+     "title": "The list describes the beast's character",
+     "text": "Murder, sorcery, idolatry, abominations and lies have each already marked the beast, the false prophet, the harlot or the dragon.",
+     "refs": [
+      "Revelation 13:13-15",
+      "Revelation 17:4-6",
+      "John 8:44"
+     ]
+    },
+    {
+     "title": "Borrowed images",
+     "text": "Fire and brimstone come from Sodom and Gog; smoke rising for ever comes from Edom's judgement. The language marks judgement as total and final.",
+     "refs": [
+      "Genesis 19:24",
+      "Isaiah 34:9-10",
+      "Ezekiel 38:22"
+     ]
+    },
+    {
+     "title": "The overcomer inherits",
+     "text": "The verse before the list promises sonship to the one who overcomes; the city's gates stay open and the nations are healed.",
+     "refs": [
+      "Revelation 21:7",
+      "Revelation 21:25",
+      "Revelation 22:2, 17"
+     ]
+    },
+    {
+     "title": "Death itself is destroyed",
+     "text": "The second death swallows the first: the last enemy is abolished.",
+     "refs": [
+      "Revelation 20:14",
+      "1 Corinthians 15:26, 54"
+     ]
+    }
+   ],
+   "evidence": [],
+   "opponent": "Most Christians through history read the lake as the place where the lost suffer consciously for ever, pointing to “for ever and ever” and to Jesus' words about eternal punishment (Matthew 25:46). Others hold that the lost are finally destroyed (Matthew 10:28).",
+   "conclusion": "Revelation's lake shows the final end of everything that opposes God: the beast, the false prophet, the devil, death itself, and all who share their character. The call of the chapter is to overcome and inherit as sons.",
+   "caution": "Every orthodox reading affirms a real final judgement. Christians differ on its nature; this study does not settle that question, and warns against using either fear or its denial to replace the gospel of Christ."
+  },
+  {
+   "id": "window-of-escape",
+   "topics": [
+    "fulfilled",
+    "olivet",
+    "josephus"
+   ],
+   "title": "Surrounded by armies, yet they escaped",
+   "question": "Jesus told his followers to flee when they saw Jerusalem surrounded by armies. How could anyone flee a surrounded city?",
+   "steps": [
+    {
+     "title": "The sign",
+     "text": "When you see Jerusalem surrounded by armies, its desolation is near: those in Judea must flee to the mountains.",
+     "refs": [
+      "Luke 21:20-22"
+     ]
+    },
+    {
+     "title": "Cestius surrounds the city, AD 66",
+     "text": "The governor of Syria attacks Jerusalem, then suddenly withdraws for no clear reason. Josephus says the city could have been taken.",
+     "refs": [
+      "Luke 21:20"
+     ]
+    },
+    {
+     "title": "“Peace and safety”",
+     "text": "The rebels rout the retreating Romans at Beth-horon and feel secure, while sudden destruction is coming.",
+     "refs": [
+      "1 Thessalonians 5:3"
+     ]
+    },
+    {
+     "title": "The flight to Pella",
+     "text": "Eusebius records that the Jerusalem church, warned beforehand, left for Pella beyond the Jordan before the war.",
+     "refs": [
+      "Matthew 24:16-20"
+     ]
+    },
+    {
+     "title": "Vespasian halts, AD 68",
+     "text": "Vespasian subdues Galilee and the countryside, but Nero's death halts his campaign before he besieges Jerusalem.",
+     "refs": [
+      "Revelation 17:10"
+     ]
+    },
+    {
+     "title": "Titus shuts the door, AD 70",
+     "text": "Titus surrounds the city with a wall at Passover. There is no way out, and the temple falls.",
+     "refs": [
+      "Luke 19:43-44"
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "year": 66,
+     "label": "Cestius retreats",
+     "detail": "The first siege is lifted.",
+     "key": true
+    },
+    {
+     "year": 68,
+     "label": "Nero dies",
+     "detail": "Vespasian's campaign pauses.",
+     "key": false
+    },
+    {
+     "year": 70,
+     "label": "Titus' wall",
+     "detail": "The city is sealed and destroyed.",
+     "key": true
+    }
+   ],
+   "opponent": "Some historians doubt the Pella tradition, since it is first recorded in the fourth century; others defend it as an early memory of the Jerusalem church preserved by Eusebius and Epiphanius.",
+   "conclusion": "The sign Jesus gave was usable: the city was surrounded and then released, twice. Those who watched had a window to escape, as Noah and Lot did before judgement fell.",
+   "caution": "Eusebius gives no numbers, and no ancient source says that not one believer died. Josephus' figure of 1.1 million dead is probably inflated."
+  },
+  {
    "id": "reign-begins",
    "topics": [
     "kingdom-now",

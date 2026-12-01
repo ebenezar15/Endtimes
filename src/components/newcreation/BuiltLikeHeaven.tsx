@@ -18,6 +18,8 @@ function Tabs({ tab, setTab }: { tab: string; setTab: (s: string) => void }) {
     ['built', t('Built like creation')],
     ['olives', t('The view from the Mount of Olives')],
     ['torn', t('Torn, shaken, fallen')],
+    ['law', t('Until heaven and earth pass')],
+    ['gate', t('The gate of heaven')],
     ['cube', t('A city with no temple')],
   ]
   return (
@@ -199,6 +201,116 @@ function Torn() {
   )
 }
 
+/** Matthew 5:18: the law stands until heaven and earth pass. Three readings of that clock. */
+function LawClock() {
+  const [r, setR] = useState(0)
+  const readings = [
+    { k: t('If it means the physical universe'), v: t('The sky and the ground are still here, so by Jesus’ words every letter of the law, sacrifices and food laws included, would still bind us. Almost no Christian believes that.'), color: 'var(--rubric)', stand: true },
+    { k: t('If it means the temple order'), v: t('The old “heaven and earth”, temple and law together, passed in AD 70, when all that was written was fulfilled. The law’s clock ran out with the house that pictured heaven and earth.'), color: 'var(--accent)', stand: false },
+    { k: t('If “until all is accomplished” is the key'), v: t('Many read “until heaven and earth pass” as a way of saying “never”, and find the law accomplished in Christ at the cross. They agree the ceremonial law no longer binds.'), color: 'var(--gold)', stand: false },
+  ]
+  const x = readings[r]
+  return (
+    <div className="grid grid-cols-[minmax(0,1fr)] items-center gap-5 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
+      <svg viewBox="0 0 300 230" className="mx-auto h-auto w-full max-w-[380px]" role="img" aria-label={t('The law held up by heaven and earth')}>
+        <motion.g initial={false} animate={{ y: x.stand ? 0 : 60, opacity: x.stand ? 1 : 0.35 }} transition={{ duration: 0.9 }}>
+          <rect x={70} y={30} width={160} height={60} rx={8} fill="color-mix(in srgb, var(--gold) 35%, var(--bg))" stroke="var(--gold)" strokeWidth={2} />
+          <text x={150} y={56} textAnchor="middle" fontSize={13} fontWeight={800} fill="var(--ink)">
+            {t('The law')}
+          </text>
+          <text x={150} y={74} textAnchor="middle" fontSize={10} fill="var(--ink-soft)">
+            {t('every letter and stroke')}
+          </text>
+        </motion.g>
+        <motion.g initial={false} animate={{ opacity: x.stand ? 1 : 0.25, scaleY: x.stand ? 1 : 0.3 }} transition={{ duration: 0.9 }} style={{ transformOrigin: '150px 200px' }}>
+          <rect x={90} y={92} width={22} height={108} fill="var(--accent)" opacity={0.7} />
+          <rect x={188} y={92} width={22} height={108} fill="var(--accent)" opacity={0.7} />
+          <text x={101} y={150} textAnchor="middle" fontSize={9} fontWeight={800} fill="var(--ink)" transform="rotate(-90 101 150)">
+            {t('heaven')}
+          </text>
+          <text x={199} y={150} textAnchor="middle" fontSize={9} fontWeight={800} fill="var(--ink)" transform="rotate(-90 199 150)">
+            {t('earth')}
+          </text>
+        </motion.g>
+        <rect x={40} y={200} width={220} height={10} rx={3} fill="var(--ink-soft)" opacity={0.5} />
+        <motion.text x={150} y={224} textAnchor="middle" fontSize={11} fontWeight={800} fill={x.color} key={r} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+          {x.stand ? t('Still standing: the law still binds') : t('Passed: the law fulfilled')}
+        </motion.text>
+      </svg>
+      <div>
+        <p className="text-[0.98rem]">{t('Jesus tied the law to heaven and earth: not the smallest letter passes from the law until heaven and earth pass and all is accomplished. So what did he mean by heaven and earth?')}</p>
+        <p className="mt-1 text-xs font-semibold text-ink-soft">{['Matthew 5:17-18', 'Luke 16:17'].map(refLabel).join(' · ')}</p>
+        <div className="mt-3 flex flex-col gap-1.5">
+          {readings.map((y, k) => (
+            <button key={k} type="button" onClick={() => setR(k)} className="rounded-xl border border-rule p-2.5 text-left text-sm font-semibold" style={r === k ? { borderColor: y.color, background: `color-mix(in srgb, ${y.color} 12%, transparent)` } : undefined}>
+              {y.k}
+            </button>
+          ))}
+        </div>
+        <AnimatePresence mode="wait">
+          <motion.p key={r} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="mt-3 rounded-xl p-3" style={{ borderLeft: `5px solid ${x.color}`, background: 'var(--surface-2, transparent)' }}>
+            {x.v}
+          </motion.p>
+        </AnimatePresence>
+        <p className="mt-2 text-xs font-semibold text-ink-soft">{['Luke 21:22', 'Hebrews 8:13', 'Isaiah 65:17-18', 'Revelation 21:4'].map(refLabel).join(' · ')}</p>
+      </div>
+    </div>
+  )
+}
+
+/** Where heaven met earth: Bethel, Babel, Zion and the temple; and now God's dwelling in his people. */
+function Gate() {
+  const stops = [
+    { k: t('Bethel: the gate of heaven'), v: t('Jacob sees a stairway joining heaven and earth and calls the place the house of God and the gate of heaven.'), r: ['Genesis 28:12-17'] },
+    { k: t('Babel: a counterfeit gate'), v: t('Babylon’s own name was understood as “gate of the god”. Its tower tried to reach heaven by human effort.'), r: ['Genesis 11:4-9'] },
+    { k: t('Zion: the navel of the earth'), v: t('Ezekiel calls the land the centre of the earth; the book of Jubilees calls Mount Zion the navel of the earth, and 1 Enoch sees Jerusalem at the middle of the earth.'), r: ['Ezekiel 38:12', 'Ezekiel 5:5'] },
+    { k: t('Jesus: the true stairway'), v: t('Jesus says the angels will ascend and descend on the Son of Man, and calls his body the temple.'), r: ['John 1:51', 'John 2:19-21'] },
+    { k: t('Not in temples made with hands'), v: t('The Lord of heaven and earth does not live in buildings made by hands; your body is a temple of the Holy Spirit.'), r: ['Acts 17:24', '1 Corinthians 6:19', 'Ephesians 2:21-22'] },
+    { k: t('God’s dwelling is with people'), v: t('The old order has passed away; God dwells among his people.'), r: ['Revelation 21:2-4'] },
+  ]
+  const [i, setI] = useState(0)
+  return (
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-5 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <svg viewBox="0 0 300 260" className="mx-auto h-auto w-full max-w-[360px]" role="img" aria-label={t('A stairway joining heaven and earth')}>
+        <rect x={0} y={0} width={300} height={70} rx={10} fill="color-mix(in srgb, var(--gold) 18%, transparent)" />
+        <text x={150} y={22} textAnchor="middle" fontSize={11} fontWeight={800} fill="var(--gold)">
+          {t('Heaven')}
+        </text>
+        <rect x={0} y={200} width={300} height={60} rx={10} fill="color-mix(in srgb, var(--accent) 16%, transparent)" />
+        <text x={150} y={250} textAnchor="middle" fontSize={11} fontWeight={800} fill="var(--accent)">
+          {t('Earth')}
+        </text>
+        {Array.from({ length: 9 }, (_, k) => (
+          <rect key={k} x={110 + (k % 2) * 6} y={196 - k * 16} width={80} height={6} rx={2} fill="var(--gold)" opacity={0.5 + k * 0.05} />
+        ))}
+        {[0, 1, 2].map((k) => (
+          <motion.circle key={k} r={5} fill="#fff" stroke="var(--gold)" initial={{ cx: 130 + k * 20, cy: 200 }} animate={{ cy: [200, 60, 200] }} transition={{ duration: 4, repeat: Infinity, delay: k * 1.3, ease: 'easeInOut' }} />
+        ))}
+        <motion.text x={150} y={130} textAnchor="middle" fontSize={13} fontWeight={900} fill="var(--ink)" key={i} initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }}>
+          {i + 1}
+        </motion.text>
+      </svg>
+      <ol className="space-y-1.5">
+        {stops.map((s, k) => (
+          <li key={k}>
+            <button type="button" onClick={() => setI(k)} className="block w-full rounded-xl border border-rule p-2.5 text-left" style={i === k ? { borderColor: 'var(--gold)', background: 'color-mix(in srgb, var(--gold) 12%, transparent)' } : undefined}>
+              <span className="font-bold">
+                {k + 1}. {s.k}
+              </span>
+              {i === k && (
+                <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="mt-1 block text-[0.92rem]">
+                  {s.v}
+                  <span className="mt-1 block text-xs font-semibold text-ink-soft">{s.r.map(refLabel).join(' · ')}</span>
+                </motion.span>
+              )}
+            </button>
+          </li>
+        ))}
+      </ol>
+    </div>
+  )
+}
+
 /** The Most Holy Place, a cube, grows into the city: no temple, for God and the Lamb are its temple. */
 function Cube() {
   const [big, setBig] = useState(false)
@@ -249,7 +361,7 @@ export function BuiltLikeHeaven() {
       <Tabs tab={tab} setTab={setTab} />
       <AnimatePresence mode="wait">
         <motion.div key={tab} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="mt-4">
-          {tab === 'built' ? <Built /> : tab === 'olives' ? <Olives /> : tab === 'torn' ? <Torn /> : <Cube />}
+          {tab === 'built' ? <Built /> : tab === 'olives' ? <Olives /> : tab === 'torn' ? <Torn /> : tab === 'law' ? <LawClock /> : tab === 'gate' ? <Gate /> : <Cube />}
         </motion.div>
       </AnimatePresence>
       <p className="mt-5 rounded-xl border border-rule p-3 text-sm text-ink-soft" style={{ borderLeft: '4px solid var(--gold)' }}>
