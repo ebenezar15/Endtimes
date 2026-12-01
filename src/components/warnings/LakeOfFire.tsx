@@ -65,7 +65,7 @@ function Thrown() {
               </motion.text>
             )}
             <text x={42 + i * 78} y={78} textAnchor="middle" fontSize={8.5} fontWeight={700} fill="var(--ink-soft)">
-              {refLabel(['Revelation 19:20', 'Revelation 20:10', 'Revelation 20:14', 'Revelation 20:15'][i])}
+              {['19:20', '20:10', '20:14', '20:15'][i]}
             </text>
           </g>
         ))}
