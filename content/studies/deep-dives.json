@@ -1,6 +1,69 @@
 {
  "dives": [
   {
+   "id": "overcoming-death",
+   "topics": [
+    "kingdom-now",
+    "revelation",
+    "hope"
+   ],
+   "title": "Overcoming sin and death: what Revelation is about",
+   "question": "Does Revelation teach the church to expect the enemy's growing power until it is rescued, or to overcome through the Lamb's victory?",
+   "steps": [
+    {
+     "title": "Why he took flesh and blood",
+     "text": "Through death he destroyed the one who had the power of death, the devil, and freed those held all their lives in slavery by the fear of death.",
+     "refs": [
+      "Hebrews 2:14-15"
+     ]
+    },
+    {
+     "title": "The first enemy and the last",
+     "text": "The wages of sin is death, and the sting of death is sin. Sin was dealt with at the cross; death, the last enemy, is destroyed in the resurrection.",
+     "refs": [
+      "Romans 6:23",
+      "1 Corinthians 15:26, 54-56"
+     ]
+    },
+    {
+     "title": "No more dominion",
+     "text": "Christ died to sin once for all and, raised, will never die again; so sin has no dominion over those in him.",
+     "refs": [
+      "Romans 6:9-14"
+     ]
+    },
+    {
+     "title": "How they overcame",
+     "text": "By the blood of the Lamb, the word of their testimony, and not loving their lives to the death.",
+     "refs": [
+      "Revelation 12:10-11"
+     ]
+    },
+    {
+     "title": "A book written to make overcomers",
+     "text": "Each of the seven letters ends with a promise to the one who overcomes, and the vision ends with the overcomer inheriting all things as God's son.",
+     "refs": [
+      "Revelation 2:7",
+      "Revelation 3:21",
+      "Revelation 21:7"
+     ]
+    },
+    {
+     "title": "The enemy under their feet",
+     "text": "The strong man is bound, the gates of Hades do not prevail, and God crushes Satan under his people's feet.",
+     "refs": [
+      "Matthew 12:29",
+      "Matthew 16:18",
+      "Romans 16:20"
+     ]
+    }
+   ],
+   "evidence": [],
+   "opponent": "Many readers stress that Revelation also shows the saints suffering and killed (6:9-11; 13:7), and that the final defeat of death waits for Christ's return. They warn against promising believers a life free of suffering now.",
+   "conclusion": "Revelation is the unveiling of the Lamb's victory and of a people who share it: sin's dominion broken, death's fear disarmed, and the enemy losing his power to rule them, until death itself is destroyed at the resurrection.",
+   "caution": "Overcoming in Revelation often meant faithfulness unto death, not escape from it. Believers still die; Christ, not the church, destroys death at his coming."
+  },
+  {
    "id": "lake-of-fire",
    "topics": [
     "warnings",

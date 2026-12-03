@@ -5,6 +5,7 @@ import { Icon } from '../components/Icon'
 import { InThisWay } from '../components/israel/InThisWay'
 import { Quiz } from '../components/israel/interactive'
 import { QUIZ } from '../components/kingdomnow/data'
+import { Overcomers } from '../components/kingdomnow/Overcomers'
 import { BeReady, DebateQs, OrderLine, Pillars, Related, ReignHero, RomansCase, Strains, Themes, ThreeOrders, Witnesses } from '../components/kingdomnow/parts'
 import { StudyMap } from '../components/StudyMap'
 import { HeroPanel } from '../components/studies/HeroPanel'
@@ -58,6 +59,10 @@ export default function KingdomNow() {
 
       <Section id="themes" title={t('How the right view answers the text')} lede={t('The key themes and passages. Tap a card to open it.')}>
         <Themes />
+      </Section>
+
+      <Section id="overcome" title={t('Overcoming sin and death')} lede={t('He shared our flesh and blood to destroy the one who had the power of death, and to free those held by its fear. Revelation shows that victory lived out in a people.')}>
+        <Overcomers />
       </Section>
 
       <Section id="strains" title={t('Where the other views strain the text')} lede={t('Tensions inside premillennialism and amillennialism. Tap a card to turn it over.')}>
