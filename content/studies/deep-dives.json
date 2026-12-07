@@ -1,6 +1,88 @@
 {
  "dives": [
   {
+   "id": "serpent-crushed",
+   "topics": [
+    "kingdom-now",
+    "fulfilled",
+    "revelation"
+   ],
+   "title": "The serpent's head crushed: Genesis 3:15 and Romans 16:20",
+   "question": "Paul told the Romans that God would soon crush Satan under their feet. When was the serpent's head crushed, and what does that mean for how we see the adversary today?",
+   "steps": [
+    {
+     "title": "The first gospel",
+     "text": "God promised enmity between the serpent's seed and the woman's seed: the serpent would strike the heel, but the woman's seed would crush its head.",
+     "refs": [
+      "Genesis 3:15"
+     ]
+    },
+    {
+     "title": "One Seed",
+     "text": "The promise narrows through Abraham and David to one Seed, Christ.",
+     "refs": [
+      "Galatians 3:16"
+     ]
+    },
+    {
+     "title": "The decisive blow",
+     "text": "At the cross the heel was struck, yet through death Christ destroyed the one who had the power of death and disarmed the powers.",
+     "refs": [
+      "Hebrews 2:14",
+      "Colossians 2:15",
+      "John 12:31"
+     ]
+    },
+    {
+     "title": "“Soon, under your feet”",
+     "text": "Paul promised the Roman church that the same victory would soon be worked out under their feet.",
+     "refs": [
+      "Romans 16:20",
+      "Luke 10:19"
+     ]
+    },
+    {
+     "title": "The persecuting order judged",
+     "text": "Jesus said the brood of vipers would bear the blood of the prophets in that generation; Paul said wrath had come on those who hindered the gospel. The fall of Jerusalem in AD 70 ended that persecuting order.",
+     "refs": [
+      "Matthew 23:33-36",
+      "1 Thessalonians 2:14-16"
+     ]
+    },
+    {
+     "title": "The final blow",
+     "text": "At the end the devil is thrown into the lake of fire and death itself is destroyed.",
+     "refs": [
+      "Revelation 20:10",
+      "1 Corinthians 15:26"
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "year": 30,
+     "label": "The cross",
+     "detail": "The serpent's head crushed; the heel struck.",
+     "key": true
+    },
+    {
+     "year": 57,
+     "label": "Romans written",
+     "detail": "“Soon under your feet.”",
+     "key": false
+    },
+    {
+     "year": 70,
+     "label": "The temple falls",
+     "detail": "The persecuting order ends.",
+     "key": true
+    }
+   ],
+   "opponent": "Most interpreters see Romans 16:20 as a promise of victory over false teachers and Satan's schemes in the church's life, fulfilled continually and finally at Christ's return, not as a reference to AD 70. The phrase “synagogue of Satan” (Revelation 2:9; 3:9) refers to local opponents in Asia, not to the temple.",
+   "conclusion": "Genesis 3:15 was decisively fulfilled at the cross, applied through the church as Paul promised, worked out in the judgement of the persecuting order in AD 70, and completed at the end. The adversary is a defeated enemy: resisted, not feared.",
+   "caution": "“Seed of the serpent” is spiritual and moral language, never racial. The so-called “serpent seed” teaching about physical descent is a heresy that has fed hatred of Jewish people, and this study rejects it."
+  },
+  {
    "id": "overcoming-death",
    "topics": [
     "kingdom-now",
