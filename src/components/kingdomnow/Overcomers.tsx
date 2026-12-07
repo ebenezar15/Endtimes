@@ -3,13 +3,18 @@ import { useEffect, useState } from 'react'
 import { t } from '../../lib/i18n'
 import { refLabel } from '../../lib/refLabel'
 import { useReducedMotion } from '../../lib/theme'
+import { DeathStory, Flowchart, TwoReigns, WhoConquers } from './OvercomersMore'
 
 const Refs = ({ refs }: { refs: string[] }) => <p className="mt-1 text-xs font-semibold text-ink-soft">{refs.map(refLabel).join(' · ')}</p>
 
 function Tabs({ tab, setTab }: { tab: string; setTab: (s: string) => void }) {
   const tabs: [string, string][] = [
     ['chains', t('Two enemies, two chains')],
+    ['flow', t('Flowchart: two reigns')],
+    ['adam', t('In Adam, in Christ')],
+    ['story', t('Death’s story')],
     ['keys', t('How they overcame')],
+    ['war', t('Who conquers?')],
     ['promises', t('Promises to the overcomer')],
     ['paths', t('Escape, or overcome?')],
   ]
@@ -314,10 +319,25 @@ export function Overcomers() {
   const [tab, setTab] = useState('chains')
   return (
     <div className="leaf p-4 sm:p-6">
+      <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="mb-4 grid gap-2 sm:grid-cols-3">
+        {[
+          [t('Sin'), t('destroyed on the cross'), 'var(--rubric)', 'Romans 6:10'],
+          [t('Death'), t('destroyed in the resurrection'), 'var(--ink-soft)', '1 Corinthians 15:26'],
+          [t('His people'), t('overcome through the Lamb'), 'var(--accent)', 'Revelation 12:11'],
+        ].map(([a, b, c, r], k) => (
+          <motion.div key={k} initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.15 * k }} className="rounded-xl p-3 text-center" style={{ background: `color-mix(in srgb, ${c} 14%, transparent)`, borderTop: `4px solid ${c}` }}>
+            <b className="block text-lg" style={{ color: c }}>
+              {a}
+            </b>
+            <span className="block text-sm">{b}</span>
+            <span className="block text-[0.7rem] font-semibold text-ink-soft">{refLabel(r)}</span>
+          </motion.div>
+        ))}
+      </motion.div>
       <Tabs tab={tab} setTab={setTab} />
       <AnimatePresence mode="wait">
         <motion.div key={tab} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="mt-4">
-          {tab === 'chains' ? <Chains /> : tab === 'keys' ? <Keys /> : tab === 'promises' ? <Promises /> : <Paths />}
+          {tab === 'chains' ? <Chains /> : tab === 'flow' ? <Flowchart /> : tab === 'adam' ? <TwoReigns /> : tab === 'story' ? <DeathStory /> : tab === 'keys' ? <Keys /> : tab === 'war' ? <WhoConquers /> : tab === 'promises' ? <Promises /> : <Paths />}
         </motion.div>
       </AnimatePresence>
     </div>
