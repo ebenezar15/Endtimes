@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react'
 import { t } from '../../lib/i18n'
 import { refLabel } from '../../lib/refLabel'
 import { useReducedMotion } from '../../lib/theme'
+import { NoMoreSea, TempleToCity } from './NoMoreSea'
 
 const PAIRS = () => [
   { a: t('The heavens and the earth were finished'), ar: 'Genesis 2:1', b: t('All the work of the tabernacle was finished'), br: 'Exodus 39:32' },
@@ -20,6 +21,8 @@ function Tabs({ tab, setTab }: { tab: string; setTab: (s: string) => void }) {
     ['torn', t('Torn, shaken, fallen')],
     ['law', t('Until heaven and earth pass')],
     ['gate', t('The gate of heaven')],
+    ['sea', t('No more sea')],
+    ['city', t('From temple to city')],
     ['cube', t('A city with no temple')],
   ]
   return (
@@ -361,7 +364,7 @@ export function BuiltLikeHeaven() {
       <Tabs tab={tab} setTab={setTab} />
       <AnimatePresence mode="wait">
         <motion.div key={tab} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="mt-4">
-          {tab === 'built' ? <Built /> : tab === 'olives' ? <Olives /> : tab === 'torn' ? <Torn /> : tab === 'law' ? <LawClock /> : tab === 'gate' ? <Gate /> : <Cube />}
+          {tab === 'built' ? <Built /> : tab === 'olives' ? <Olives /> : tab === 'torn' ? <Torn /> : tab === 'law' ? <LawClock /> : tab === 'gate' ? <Gate /> : tab === 'sea' ? <NoMoreSea /> : tab === 'city' ? <TempleToCity /> : <Cube />}
         </motion.div>
       </AnimatePresence>
       <p className="mt-5 rounded-xl border border-rule p-3 text-sm text-ink-soft" style={{ borderLeft: '4px solid var(--gold)' }}>
