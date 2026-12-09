@@ -4,7 +4,7 @@ import { KeyIdeas } from '../components/studies/KeyIdeas'
 import { KEY_IDEAS } from '../components/studies/keyIdeasData'
 import { StudyMap } from '../components/StudyMap'
 import { DeepDives } from '../components/DeepDives'
-import { HighPriest, OLIVET_OBJECTIONS, OneDay, Synoptic } from '../components/olivet/ThreeGospels'
+import { CrossingLines, HighPriest, OLIVET_OBJECTIONS, OneDay, Synoptic } from '../components/olivet/ThreeGospels'
 import { Objections } from '../components/fulfilled/parts'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
@@ -296,6 +296,7 @@ export default function Olivet() {
 
       <Section id="one-day" title={t('One day, not two')} lede={t('Does Matthew 24 split at verse 36 into AD 70 and the far future? Luke 17 puts both “halves” on one day.')}>
         <OneDay />
+        <CrossingLines />
       </Section>
 
       <Section id="high-priest" title={t('He entered the cloud; he appears again')} lede={t('The Day of Atonement pattern fulfilled in Christ: the high priest went into the cloud and came out to the waiting people.')}>

@@ -135,6 +135,171 @@ export function OneDay() {
   )
 }
 
+/** Luke 17 in its own order on the left, Matthew 24 in order on the right; the lines cross the verse-36 divide both ways. */
+export function CrossingLines() {
+  const luke = [
+    { v: '17:23', s: t('“Look, there!” or “Look, here!”') },
+    { v: '17:24', s: t('As the lightning flashes') },
+    { v: '17:25', s: t('Rejected by this generation') },
+    { v: '17:26', s: t('As in the days of Noah') },
+    { v: '17:27', s: t('Eating, drinking, marrying') },
+    { v: '17:31', s: t('One on the housetop') },
+    { v: '17:34', s: t('One taken, the other left') },
+    { v: '17:35', s: t('Two women grinding') },
+    { v: '17:37', s: t('Where the corpse is, the vultures') },
+  ]
+  const matt = ['24:17', '24:23', '24:27', '24:28', '24:34', '24:37', '24:38', '24:40', '24:41']
+  const links = [1, 2, 4, 5, 6, 0, 7, 8, 3] // index in matt for each Luke row
+  const reduce = useReducedMotion()
+  const [n, setN] = useState(reduce ? luke.length : 0)
+  useEffect(() => {
+    if (n >= luke.length) return
+    const id = setTimeout(() => setN((k) => k + 1), 650)
+    return () => clearTimeout(id)
+  }, [n, luke.length])
+  const rowH = 34
+  const top = 30
+  const y = (k: number) => top + k * rowH + rowH / 2
+  const divide = top + 5 * rowH // between 24:34 (index 4) and 24:37 (index 5)
+  const L = 250
+  const R = 470
+  const LC = 90
+  const RC = 262
+  return (
+    <div className="leaf mt-4 p-4 sm:p-6">
+      <p className="font-bold">{t('Is there a divide at Matthew 24:36? The lines cross it both ways.')}</p>
+      <div className="mt-3 hidden sm:block">
+        <svg viewBox="0 0 560 352" className="h-auto w-full min-w-[520px]" role="img" aria-label={t('Luke 17 mapped onto Matthew 24')}>
+          <text x={8} y={18} fontSize={12} fontWeight={800} fill="var(--ink)">
+            {t('Luke 17, in order')}
+          </text>
+          <text x={552} y={18} textAnchor="end" fontSize={12} fontWeight={800} fill="var(--ink)">
+            {t('Matthew 24, in order')}
+          </text>
+          {luke.map((r, k) => (
+            <g key={k}>
+              <rect x={4} y={top + k * rowH + 3} width={L - 8} height={rowH - 6} rx={6} fill={k % 2 ? 'color-mix(in srgb, var(--gold) 6%, transparent)' : 'color-mix(in srgb, var(--gold) 12%, transparent)'} />
+              <text x={12} y={y(k) + 4} fontSize={10.5} fill="var(--ink)">
+                <tspan fontWeight={800} fill="var(--gold)">
+                  {r.v}
+                </tspan>{' '}
+                {r.s}
+              </text>
+            </g>
+          ))}
+          {matt.map((m, k) => (
+            <g key={m}>
+              <rect x={R} y={top + k * rowH + 3} width={84} height={rowH - 6} rx={6} fill={k < 5 ? 'color-mix(in srgb, var(--gold) 16%, transparent)' : 'color-mix(in srgb, var(--accent) 16%, transparent)'} stroke={k < 5 ? 'var(--gold)' : 'var(--accent)'} />
+              <text x={R + 42} y={y(k) + 4} textAnchor="middle" fontSize={11} fontWeight={800} fill="var(--ink)">
+                {m}
+              </text>
+            </g>
+          ))}
+          <line x1={R - 20} x2={556} y1={divide} y2={divide} stroke="var(--rubric)" strokeWidth={3} />
+          <text x={R - 24} y={divide + 4} textAnchor="end" fontSize={10} fontWeight={800} fill="var(--rubric)">
+            {t('24:36 ?')}
+          </text>
+          <defs>
+            <marker id="cl-a" viewBox="0 0 10 10" refX={8} refY={5} markerWidth={6} markerHeight={6} orient="auto">
+              <path d="M0 0 L10 5 L0 10 Z" fill="var(--ink)" />
+            </marker>
+          </defs>
+          {links.map((to, k) => {
+            const crosses = (y(k) < divide) !== (y(to) < divide)
+            return (
+              <motion.path
+                key={k}
+                d={`M${L} ${y(k)} C${L + 90} ${y(k)} ${R - 90} ${y(to)} ${R - 4} ${y(to)}`}
+                fill="none"
+                stroke={crosses ? 'var(--rubric)' : 'var(--ink)'}
+                strokeWidth={crosses ? 2.5 : 1.8}
+                markerEnd="url(#cl-a)"
+                initial={false}
+                animate={{ pathLength: k < n ? 1 : 0, opacity: k < n ? 1 : 0 }}
+                transition={{ duration: 0.6 }}
+              />
+            )
+          })}
+        </svg>
+      </div>
+      <div className="mt-3 sm:hidden">
+        <svg viewBox="0 0 330 352" className="h-auto w-full" role="img" aria-label={t('Luke 17 mapped onto Matthew 24')}>
+          <text x={8} y={18} fontSize={12} fontWeight={800} fill="var(--ink)">
+            {t('Luke 17')}
+          </text>
+          <text x={326} y={18} textAnchor="end" fontSize={12} fontWeight={800} fill="var(--ink)">
+            {t('Matthew 24')}
+          </text>
+          {luke.map((r, k) => (
+            <g key={k}>
+              <rect x={4} y={top + k * rowH + 3} width={LC - 8} height={rowH - 6} rx={6} fill={k % 2 ? 'color-mix(in srgb, var(--gold) 6%, transparent)' : 'color-mix(in srgb, var(--gold) 12%, transparent)'} />
+              <text x={12} y={y(k) + 4} fontSize={10.5} fill="var(--ink)">
+                <tspan fontWeight={800} fill="var(--gold)">
+                  {r.v}
+                </tspan>
+              </text>
+            </g>
+          ))}
+          {matt.map((m, k) => (
+            <g key={m}>
+              <rect x={RC} y={top + k * rowH + 3} width={60} height={rowH - 6} rx={6} fill={k < 5 ? 'color-mix(in srgb, var(--gold) 16%, transparent)' : 'color-mix(in srgb, var(--accent) 16%, transparent)'} stroke={k < 5 ? 'var(--gold)' : 'var(--accent)'} />
+              <text x={RC + 30} y={y(k) + 4} textAnchor="middle" fontSize={11} fontWeight={800} fill="var(--ink)">
+                {m}
+              </text>
+            </g>
+          ))}
+          <line x1={RC - 16} x2={326} y1={divide} y2={divide} stroke="var(--rubric)" strokeWidth={3} />
+          <text x={RC - 18} y={divide + 4} textAnchor="end" fontSize={10} fontWeight={800} fill="var(--rubric)">
+            {t('24:36 ?')}
+          </text>
+          <defs>
+            <marker id="cl-b" viewBox="0 0 10 10" refX={8} refY={5} markerWidth={6} markerHeight={6} orient="auto">
+              <path d="M0 0 L10 5 L0 10 Z" fill="var(--ink)" />
+            </marker>
+          </defs>
+          {links.map((to, k) => {
+            const crosses = (y(k) < divide) !== (y(to) < divide)
+            return (
+              <motion.path
+                key={k}
+                d={`M${LC} ${y(k)} C${LC + 70} ${y(k)} ${RC - 70} ${y(to)} ${RC - 4} ${y(to)}`}
+                fill="none"
+                stroke={crosses ? 'var(--rubric)' : 'var(--ink)'}
+                strokeWidth={crosses ? 2.5 : 1.8}
+                markerEnd="url(#cl-b)"
+                initial={false}
+                animate={{ pathLength: k < n ? 1 : 0, opacity: k < n ? 1 : 0 }}
+                transition={{ duration: 0.6 }}
+              />
+            )
+          })}
+        </svg>
+        <ul className="mt-2 grid grid-cols-1 gap-1 text-xs">
+          {luke.map((r) => (
+            <li key={r.v}>
+              <b className="text-gold">{r.v}</b> {r.s}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div className="mt-3 grid gap-3 md:grid-cols-2">
+        <p className="rounded-xl p-3 text-sm" style={{ background: 'color-mix(in srgb, var(--rubric) 10%, transparent)' }}>
+          <b>{t('What the lines show')}: </b>
+          {t('Luke’s single account of “the day the Son of Man is revealed” draws from both sides of Matthew’s verse 36, in a different order. If Matthew 24 changed subject at verse 36, Luke has blended two events separated by thousands of years.')}
+        </p>
+        <p className="rounded-xl border border-rule p-3 text-sm text-ink-soft" style={{ borderLeft: '4px solid var(--gold)' }}>
+          {t('Fair note: Luke 17:25 speaks of the Son of Man being rejected by this generation, which links to Matthew 24:34 by its key phrase rather than its exact wording. Some think Luke 17 was spoken on another occasion; even so, Jesus used the same sayings for one day.')}
+        </p>
+      </div>
+      <div className="mt-3 flex justify-center">
+        <button type="button" className="btn py-1.5 text-sm" onClick={() => setN(0)}>
+          ↻ {t('Replay')}
+        </button>
+      </div>
+    </div>
+  )
+}
+
 /** The Day of Atonement pattern: the high priest went in with a cloud and came out again. */
 export function HighPriest() {
   const steps = [
