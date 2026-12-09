@@ -133,6 +133,31 @@ export function NoMoreSea() {
           <span className="mt-1 block text-xs font-semibold text-ink-soft">{['Revelation 13:1', 'Isaiah 57:20', 'Revelation 1:9'].map(refLabel).join(' · ')}</span>
         </p>
       </div>
+      <div className="mt-4 rounded-2xl p-4" style={{ background: 'color-mix(in srgb, #b45309 10%, transparent)', border: '1px solid color-mix(in srgb, #b45309 40%, transparent)' }}>
+        <p className="font-bold" style={{ color: '#b45309' }}>
+          {t('The Sea by the numbers')}
+        </p>
+        <div className="mt-3 grid gap-4 sm:grid-cols-[10rem_minmax(0,1fr)]">
+          <svg viewBox="0 0 160 160" className="mx-auto h-auto w-40" role="img" aria-label={t('Twelve oxen, three facing each direction')}>
+            <circle cx={80} cy={80} r={34} fill="#38bdf8" opacity={0.7} stroke="#b45309" strokeWidth={4} />
+            {Array.from({ length: 12 }, (_, k) => {
+              const a = (k / 12) * Math.PI * 2 + Math.PI / 12
+              return <motion.rect key={k} x={80 + Math.cos(a) * 56 - 7} y={80 + Math.sin(a) * 56 - 5} width={14} height={10} rx={3} fill="#b45309" initial={{ opacity: 0, scale: 0 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ delay: k * 0.08 }} />
+            })}
+            {[t('N'), t('E'), t('S'), t('W')].map((d, k) => (
+              <text key={d} x={80 + [0, 74, 0, -74][k]} y={80 + [-70, 4, 78, 4][k]} textAnchor="middle" fontSize={10} fontWeight={800} fill="var(--ink-soft)">
+                {d}
+              </text>
+            ))}
+          </svg>
+          <ul className="space-y-1.5 text-sm">
+            <li>{t('Ten cubits from brim to brim (about 4.5 metres), five cubits high, thirty cubits around.')} <span className="text-xs text-ink-soft">{refLabel('1 Kings 7:23')}</span></li>
+            <li>{t('Set on twelve bronze oxen, three facing each direction, like the twelve tribes camped round the tabernacle.')} <span className="text-xs text-ink-soft">{['1 Kings 7:25', 'Numbers 2:2'].map(refLabel).join(' · ')}</span></li>
+            <li>{t('It held two thousand baths (Chronicles gives three thousand), a vast reservoir for cleansing.')} <span className="text-xs text-ink-soft">{['1 Kings 7:26', '2 Chronicles 4:5'].map(refLabel).join(' · ')}</span></li>
+            <li>{t('Ten smaller lavers on wheeled stands washed the offerings; the Sea was for the priests to wash in.')} <span className="text-xs text-ink-soft">{['1 Kings 7:38', '2 Chronicles 4:6'].map(refLabel).join(' · ')}</span></li>
+          </ul>
+        </div>
+      </div>
       <p className="mt-3 text-xs text-ink-soft">{t('A historical note: Solomon’s great Sea was broken up by the Babylonians; the temple of Jesus’ day had a large bronze laver for washing in its place.')} {refLabel('2 Kings 25:13')}</p>
     </div>
   )

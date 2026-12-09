@@ -5,6 +5,7 @@ import { KEY_IDEAS } from '../components/studies/keyIdeasData'
 import { StudyMap } from '../components/StudyMap'
 import { DeepDives } from '../components/DeepDives'
 import { BuiltLikeHeaven } from '../components/newcreation/BuiltLikeHeaven'
+import { COVENANT_OBJECTIONS, CovenantWorld } from '../components/newcreation/CovenantWorld'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Prose } from '../components/Gloss'
@@ -63,6 +64,13 @@ export default function NewCreation() {
 
       <Section id="built" title={t('Israel built heaven and earth')} lede={t('The covenant lawsuit: the tabernacle built in the words of creation, Jesus facing the temple as he spoke of heaven and earth passing, the curtain torn and the house fallen, and a city with no temple.')}>
         <BuiltLikeHeaven />
+      </Section>
+
+      <Section id="covenant-world" title={t('Heaven and earth = covenant world')} lede={t('Scripture uses “heaven and earth” for God’s covenant world. Five witnesses, the old and new worlds, Isaiah 65-66, and Peter’s “elements”, with the objections answered.')}>
+        <CovenantWorld />
+        <div className="mt-4">
+          <Objections items={COVENANT_OBJECTIONS()} />
+        </div>
       </Section>
 
       <Section id="echoes" title={t('Creation words, used again')} lede={t('When God forms, judges or remakes his people, Scripture reaches for the words of Genesis 1.')}>

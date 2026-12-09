@@ -1,6 +1,111 @@
 {
  "dives": [
   {
+   "id": "one-day-not-two",
+   "topics": [
+    "olivet",
+    "fulfilled",
+    "claims"
+   ],
+   "title": "One day, not two: does Matthew 24 split at verse 36?",
+   "question": "Many divide Matthew 24 at verse 36, with AD 70 before it and the second coming after it. Do the Gospels support a split?",
+   "steps": [
+    {
+     "title": "The proposed split",
+     "text": "Verses 1-35 are read as AD 70 and verses 36 onward as the end of history, because of the change from “these things” to “that day”.",
+     "refs": [
+      "Matthew 24:34-36"
+     ]
+    },
+    {
+     "title": "Luke 17 mixes both halves",
+     "text": "Luke places “look here”, lightning, Noah, the housetop, one taken and the vultures together on one day: sayings Matthew puts on both sides of verse 36.",
+     "refs": [
+      "Luke 17:22-37"
+     ]
+    },
+    {
+     "title": "Mark and Luke 21 run straight on",
+     "text": "Mark and Luke move from “this generation” into “that day” with no break.",
+     "refs": [
+      "Mark 13:30-33",
+      "Luke 21:32-36"
+     ]
+    },
+    {
+     "title": "Hour versus generation",
+     "text": "No one knew the day or hour; but Jesus gave them the generation.",
+     "refs": [
+      "Matthew 24:34, 36"
+     ]
+    },
+    {
+     "title": "Taken in judgement",
+     "text": "In Noah's day the flood took them away; those taken were judged, those left were spared.",
+     "refs": [
+      "Matthew 24:39-41"
+     ]
+    }
+   ],
+   "evidence": [],
+   "opponent": "Many partial preterists and others see a real transition at 24:36: “that day” in the singular points to the final day, and the parables of chapter 25 look to the last judgement. Luke 17 may be a separate occasion using similar language.",
+   "conclusion": "The Gospels give strong reason to read the discourse as one connected answer about that generation. Readers differ on verse 36, but either way the coming of 24:30 belongs to “this generation”.",
+   "caution": "Every view affirms Christ's future bodily return and the final judgement (Acts 1:11; Matthew 25:31-46)."
+  },
+  {
+   "id": "high-priest-pattern",
+   "topics": [
+    "olivet",
+    "fulfilled",
+    "kingdom-now"
+   ],
+   "title": "He entered the cloud; he appears again",
+   "question": "How does the Day of Atonement explain Christ's ascension in a cloud and his “second appearing”?",
+   "steps": [
+    {
+     "title": "Into the cloud",
+     "text": "The high priest went behind the veil with blood and a cloud of incense, hidden from the people.",
+     "refs": [
+      "Leviticus 16:12-15"
+     ]
+    },
+    {
+     "title": "The people waited",
+     "text": "The people waited outside; his coming out meant the offering was accepted.",
+     "refs": [
+      "Luke 1:10, 21"
+     ]
+    },
+    {
+     "title": "Christ entered heaven itself",
+     "text": "By his own blood he entered the true holy place; a cloud received him out of sight.",
+     "refs": [
+      "Hebrews 9:11-12, 24",
+      "Acts 1:9"
+     ]
+    },
+    {
+     "title": "He will appear a second time",
+     "text": "As the priest came out, Christ will appear a second time to save those who eagerly wait for him.",
+     "refs": [
+      "Hebrews 9:28"
+     ]
+    },
+    {
+     "title": "Glorified in his saints",
+     "text": "He comes with his holy ones and is glorified in them.",
+     "refs": [
+      "2 Thessalonians 1:10",
+      "Jude 14"
+     ]
+    }
+   ],
+   "evidence": [],
+   "opponent": "Some read the second appearing wholly as Christ revealed in his people at AD 70. Most Christians, with the creeds, hold that Acts 1:11 promises a bodily return “in the same way” he went.",
+   "conclusion": "The high priest pattern shows the shape of Christ's work: offering, entry, and appearing. His glory now fills a living temple of saints, a foretaste of his final appearing.",
+   "caution": "Partial preterism keeps a future, bodily return; reading every appearing as past is the full-preterist view, outside the creeds."
+  },
+  {
    "id": "no-more-sea",
    "topics": [
     "new-creation",

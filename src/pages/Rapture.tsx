@@ -3,7 +3,9 @@ import { HeroPanel } from '../components/studies/HeroPanel'
 import { KeyIdeas } from '../components/studies/KeyIdeas'
 import { KEY_IDEAS } from '../components/studies/keyIdeasData'
 import { RaptureHero } from '../components/rapture/RaptureHero'
+import { Objections } from '../components/fulfilled/parts'
 import { LittleSeason } from '../components/rapture/LittleSeason'
+import { PREMIL_OBJECTIONS, PremilRoadmap } from '../components/rapture/PremilRoadmap'
 import { StudyMap } from '../components/StudyMap'
 import { DeepDives } from '../components/DeepDives'
 import { Link } from 'react-router-dom'
@@ -83,6 +85,13 @@ export default function Rapture() {
 
       <Section id="millennium" title={t('The millennium: four views in order')} lede={t('Each view’s order of events from now to the eternal state. Tap a view to read how it handles Revelation 20.')}>
         <MillSequences views={s.millViews} />
+      </Section>
+
+      <Section id="premil-road" title={t('“Jesus’ coming is not the end, it’s the beginning”: the premillennial roadmap')} lede={t('A popular premillennial roadmap, stop by stop: what the view teaches, what every view shares, and where this study differs. Then the common objections, answered.')}>
+        <PremilRoadmap />
+        <div className="mt-4">
+          <Objections items={PREMIL_OBJECTIONS()} />
+        </div>
       </Section>
 
       <Section id="little-season" title={t('“Satan’s little season”: are we in it?')} lede={t('Revelation 20 says Satan is bound for a thousand years, then released for a little while. Where each reading places that season, the enemy’s four names, the final battle decoded, and why evil remains.')}>

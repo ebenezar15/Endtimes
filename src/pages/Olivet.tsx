@@ -4,6 +4,8 @@ import { KeyIdeas } from '../components/studies/KeyIdeas'
 import { KEY_IDEAS } from '../components/studies/keyIdeasData'
 import { StudyMap } from '../components/StudyMap'
 import { DeepDives } from '../components/DeepDives'
+import { HighPriest, OLIVET_OBJECTIONS, OneDay, Synoptic } from '../components/olivet/ThreeGospels'
+import { Objections } from '../components/fulfilled/parts'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -238,6 +240,10 @@ export default function Olivet() {
         </div>
       </Section>
 
+      <Section id="three-gospels" title={t('Three Gospels, one discourse')} lede={t('Matthew 24, Mark 13 and Luke 21 side by side, row by row. Tap a row: Luke’s “Jerusalem surrounded by armies” explains the abomination, and all three carry the same time limit.')}>
+        <Synoptic />
+      </Section>
+
       <Section id="discourse" title={t('Matthew 24 verse by verse')} lede={t('Step through the discourse. For each unit read the first-century setting, the key issue, every view’s reading and the evidence each side offers.')}>
         <DiscourseWalk />
       </Section>
@@ -286,6 +292,18 @@ export default function Olivet() {
         <div className="leaf mt-4 p-4">
           <ViewReadings readings={o.generation.readings} initial={lens} />
         </div>
+      </Section>
+
+      <Section id="one-day" title={t('One day, not two')} lede={t('Does Matthew 24 split at verse 36 into AD 70 and the far future? Luke 17 puts both “halves” on one day.')}>
+        <OneDay />
+      </Section>
+
+      <Section id="high-priest" title={t('He entered the cloud; he appears again')} lede={t('The Day of Atonement pattern fulfilled in Christ: the high priest went into the cloud and came out to the waiting people.')}>
+        <HighPriest />
+      </Section>
+
+      <Section id="olivet-objections" title={t('Common objections, answered')} lede={t('The questions most often raised against reading the Olivet Discourse as fulfilled in that generation.')}>
+        <Objections items={OLIVET_OBJECTIONS()} />
       </Section>
 
       <Section id="related" title={t('Related passages in the Gospels')} lede={t('Other sayings with a time element, read through each view.')}>

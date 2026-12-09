@@ -7,6 +7,8 @@ import { Quiz } from '../components/israel/interactive'
 import { QUIZ } from '../components/kingdomnow/data'
 import { Overcomers } from '../components/kingdomnow/Overcomers'
 import { SerpentCrushed } from '../components/kingdomnow/SerpentCrushed'
+import { NATION_OBJECTIONS, WhichNation } from '../components/kingdomnow/WhichNation'
+import { Objections } from '../components/fulfilled/parts'
 import { BeReady, DebateQs, OrderLine, Pillars, Related, ReignHero, RomansCase, Strains, Themes, ThreeOrders, Witnesses } from '../components/kingdomnow/parts'
 import { StudyMap } from '../components/StudyMap'
 import { HeroPanel } from '../components/studies/HeroPanel'
@@ -68,6 +70,13 @@ export default function KingdomNow() {
 
       <Section id="serpent" title={t('The serpent’s head crushed: Genesis 3:15 to Romans 16:20')} lede={t('The first promise of the gospel traced to the cross, to Paul’s “soon”, to AD 70 and to the end. The claims are checked against the text, and the question answered: how should we see the adversary today?')}>
         <SerpentCrushed />
+      </Section>
+
+      <Section id="nation" title={t('Which nation? Matthew 21:43 and Christian nationalism')} lede={t('The kingdom taken from the tenants and given to a nation bearing its fruit. Test each answer, then the objections.')}>
+        <WhichNation />
+        <div className="mt-4">
+          <Objections items={NATION_OBJECTIONS()} />
+        </div>
       </Section>
 
       <Section id="strains" title={t('Where the other views strain the text')} lede={t('Tensions inside premillennialism and amillennialism. Tap a card to turn it over.')}>
