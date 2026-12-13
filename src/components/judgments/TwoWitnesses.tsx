@@ -88,40 +88,26 @@ export function TwoWitnesses() {
           </div>
         </div>
       </div>
-      <div className="mt-5 overflow-x-auto">
-        <table className="w-full min-w-[560px] border-separate border-spacing-y-1 text-sm">
-          <thead>
-            <tr className="text-left text-xs uppercase tracking-widest text-ink-soft">
-              <th className="px-2">{t('Reading')}</th>
-              <th className="px-2">{t('Who the witnesses are')}</th>
-              <th className="px-2">{t('Strength')}</th>
-              <th className="px-2">{t('Difficulty')}</th>
-            </tr>
-          </thead>
-          <tbody>
+      <div className="mt-5 grid gap-2">
+        <div className="hidden grid-cols-4 gap-3 px-3 text-left text-xs uppercase tracking-widest text-ink-soft md:grid">
+          <span>{t('Reading')}</span>
+          <span>{t('Who the witnesses are')}</span>
+          <span>{t('Strength')}</span>
+          <span>{t('Difficulty')}</span>
+        </div>
             {[
               [t('Testimony of the Law and the Prophets'), t('The covenant’s legal and prophetic witness, opposed and vindicated in Jerusalem'), t('Fits two witnesses as legal testimony, Moses and Elijah, and the city where the Lord was crucified'), t('Bodies, death and resurrection are personal images'), 'var(--accent)'],
               [t('The church’s witness'), t('The witnessing church, Spirit-filled lampstands'), t('Revelation 1:20 makes lampstands churches'), t('Why exactly two'), 'var(--gold)'],
               [t('Two apostles or leaders before AD 70'), t('Often Peter and Paul, or James and John'), t('Real martyrs in the first century'), t('They did not die in Jerusalem together'), 'var(--violet, var(--accent))'],
               [t('Two future prophets'), t('Moses and Elijah, or Enoch and Elijah, in a rebuilt Jerusalem'), t('Reads the details literally'), t('Ignores the time words of chapter 1 and needs a future temple'), 'var(--rubric)'],
             ].map(([a, b, c, d, col], k) => (
-              <motion.tr key={k} initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: k * 0.12 }}>
-                <td className="rounded-l-lg px-2 py-2 font-bold" style={{ borderLeft: `4px solid ${col}`, background: 'color-mix(in srgb, var(--gold) 6%, transparent)' }}>
-                  {a}
-                </td>
-                <td className="px-2 py-2" style={{ background: 'color-mix(in srgb, var(--gold) 6%, transparent)' }}>
-                  {b}
-                </td>
-                <td className="px-2 py-2" style={{ background: 'color-mix(in srgb, var(--gold) 6%, transparent)' }}>
-                  {c}
-                </td>
-                <td className="rounded-r-lg px-2 py-2" style={{ background: 'color-mix(in srgb, var(--gold) 6%, transparent)' }}>
-                  {d}
-                </td>
-              </motion.tr>
+              <motion.div key={k} initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: k * 0.12 }} className="grid gap-1 rounded-lg px-3 py-2 text-sm md:grid-cols-4 md:gap-3" style={{ borderLeft: `4px solid ${col}`, background: 'color-mix(in srgb, var(--gold) 6%, transparent)' }}>
+                <div className="font-bold">{a}</div>
+                <div><span className="text-xs text-ink-soft md:hidden">{t('Who the witnesses are')}: </span>{b}</div>
+                <div><span className="text-xs text-ink-soft md:hidden">{t('Strength')}: </span>{c}</div>
+                <div><span className="text-xs text-ink-soft md:hidden">{t('Difficulty')}: </span>{d}</div>
+              </motion.div>
             ))}
-          </tbody>
-        </table>
       </div>
       <p className="mt-3 rounded-xl p-3 text-center font-bold" style={{ background: 'color-mix(in srgb, var(--gold) 14%, transparent)' }}>
         {t('You are not waiting for two men to arrive. The testimony was given, opposed in the city that killed the prophets, and vindicated. You live on the other side of it, in the Christ it pointed to.')}
