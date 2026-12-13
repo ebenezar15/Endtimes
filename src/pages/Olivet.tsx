@@ -4,6 +4,8 @@ import { KeyIdeas } from '../components/studies/KeyIdeas'
 import { KEY_IDEAS } from '../components/studies/keyIdeasData'
 import { StudyMap } from '../components/StudyMap'
 import { DeepDives } from '../components/DeepDives'
+import { CloudsComing } from '../components/olivet/CloudsComing'
+import { ThisSameJesus } from '../components/olivet/ThisSameJesus'
 import { CrossingLines, HighPriest, OLIVET_OBJECTIONS, OneDay, Synoptic } from '../components/olivet/ThreeGospels'
 import { Objections } from '../components/fulfilled/parts'
 import { AnimatePresence, motion } from 'framer-motion'
@@ -299,8 +301,16 @@ export default function Olivet() {
         <CrossingLines />
       </Section>
 
+      <Section id="clouds" title={t('Coming on the clouds: judgement, power and glory')} lede={t('In the prophets “coming on the clouds” is judgement language, and the cloud is also the glory of God’s presence. With witnesses from church history.')}>
+        <CloudsComing />
+      </Section>
+
       <Section id="high-priest" title={t('He entered the cloud; he appears again')} lede={t('The Day of Atonement pattern fulfilled in Christ: the high priest went into the cloud and came out to the waiting people.')}>
         <HighPriest />
+      </Section>
+
+      <Section id="this-same-jesus" title={t('“This same Jesus”: Acts 1:11 read carefully')} lede={t('The Greek says “this Jesus”, stressing who he is, and Christ already dwells in his people. The verse also says how he will come. Each claim checked.')}>
+        <ThisSameJesus />
       </Section>
 
       <Section id="olivet-objections" title={t('Common objections, answered')} lede={t('The questions most often raised against reading the Olivet Discourse as fulfilled in that generation.')}>

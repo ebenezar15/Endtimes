@@ -6,6 +6,7 @@ import { Link } from 'react-router-dom'
 import type { JudgmentsStudy } from '../content/schema'
 import { Prose } from '../components/Gloss'
 import { Objections } from '../components/fulfilled/parts'
+import { TwoWitnesses } from '../components/judgments/TwoWitnesses'
 import { Icon } from '../components/Icon'
 import { Quiz } from '../components/israel/interactive'
 import { Bookends, Escalation, ExodusTable, Interludes, JudgmentBoard, SET, Structures, SymbolDeck } from '../components/judgments/parts'
@@ -88,6 +89,10 @@ export default function Judgments() {
       <Section id="interludes" title={t('The interludes between the judgements')} lede={t('Before and between the blows, God seals and protects his people.')}>
         <Interludes items={s.interludes} />
       </Section>
+      <Section id="two-witnesses" title={t('The two witnesses were never two men')} lede={t('Revelation 11 read as its first hearers heard it: two witnesses that make a case stand, the Law and the Prophets, opposed in the city where their Lord was crucified, and vindicated.')}>
+        <TwoWitnesses />
+      </Section>
+
       <Section id="symbols" title={t('The beast, 666, Babylon and other symbols')} lede={t('Tap a symbol for both readings.')}>
         <SymbolDeck items={s.symbols} />
       </Section>

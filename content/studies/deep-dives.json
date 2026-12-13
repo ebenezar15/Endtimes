@@ -1,6 +1,122 @@
 {
  "dives": [
   {
+   "id": "two-witnesses",
+   "topics": [
+    "judgments",
+    "revelation",
+    "fulfilled"
+   ],
+   "title": "The two witnesses: testimony, not two men",
+   "question": "Are the two witnesses of Revelation 11 two future prophets in a rebuilt Jerusalem, or something John's first readers would recognise?",
+   "steps": [
+    {
+     "title": "Two witnesses make a case",
+     "text": "The law establishes every matter by two or three witnesses.",
+     "refs": [
+      "Deuteronomy 19:15"
+     ]
+    },
+    {
+     "title": "Two tablets of testimony",
+     "text": "The covenant was given on two tablets of the testimony.",
+     "refs": [
+      "Exodus 31:18"
+     ]
+    },
+    {
+     "title": "Olive trees and lampstands",
+     "text": "John names them the two olive trees and lampstands of Zechariah 4; in Revelation lampstands are churches.",
+     "refs": [
+      "Revelation 11:4",
+      "Zechariah 4:11-14",
+      "Revelation 1:20"
+     ]
+    },
+    {
+     "title": "Moses and Elijah",
+     "text": "Their signs are those of Moses and Elijah: the Law and the Prophets.",
+     "refs": [
+      "Revelation 11:6",
+      "Matthew 17:3"
+     ]
+    },
+    {
+     "title": "Where their Lord was crucified",
+     "text": "They are killed in the great city where their Lord was crucified: Jerusalem.",
+     "refs": [
+      "Revelation 11:8"
+     ]
+    },
+    {
+     "title": "Vindicated",
+     "text": "They rise and ascend, the city is shaken, and the kingdom of the world becomes the kingdom of Christ.",
+     "refs": [
+      "Revelation 11:11-15"
+     ]
+    }
+   ],
+   "evidence": [],
+   "opponent": "Futurists expect two literal prophets, often Moses and Elijah or Enoch and Elijah, ministering in Jerusalem for 1,260 days before the return. Others see two first-century leaders, such as Peter and Paul, or the witnessing church as a whole.",
+   "conclusion": "Read in its setting, Revelation 11 shows the covenant's testimony, carried by Spirit-filled witnesses, opposed in Jerusalem and vindicated before the city fell. We are not waiting for two men to arrive.",
+   "caution": "Readers who share the fulfilled reading differ on whether the witnesses are the testimony itself, the church, or two individuals; the main point, a first-century fulfilment in Jerusalem, is shared."
+  },
+  {
+   "id": "this-same-jesus",
+   "topics": [
+    "olivet",
+    "kingdom-now",
+    "claims"
+   ],
+   "title": "“This same Jesus”: will Christ return bodily?",
+   "question": "Some argue that Acts 1:11 stresses only Christ's identity, and that his coming is Christ manifest in his people. What does the verse say?",
+   "steps": [
+    {
+     "title": "“This Jesus”",
+     "text": "The Greek reads houtos ho Iēsous, stressing identity: the same person, not another.",
+     "refs": [
+      "Acts 1:11",
+      "Acts 17:3"
+     ]
+    },
+    {
+     "title": "Christ in you",
+     "text": "The risen Christ dwells in his people by the Spirit: the hope of glory.",
+     "refs": [
+      "Colossians 1:27",
+      "2 Corinthians 13:5"
+     ]
+    },
+    {
+     "title": "“In the same way”",
+     "text": "The angels add that he will come in the same way (hon tropon) as they saw him go: visibly, in a cloud.",
+     "refs": [
+      "Acts 1:9-11"
+     ]
+    },
+    {
+     "title": "A body raised and glorified",
+     "text": "The risen Jesus had flesh and bones and ate before them; he will transform our bodies to be like his.",
+     "refs": [
+      "Luke 24:39-43",
+      "Philippians 3:20-21"
+     ]
+    },
+    {
+     "title": "When he appears",
+     "text": "When Christ, who is our life, appears, we will appear with him in glory and be like him.",
+     "refs": [
+      "Colossians 3:4",
+      "1 John 3:2"
+     ]
+    }
+   ],
+   "evidence": [],
+   "opponent": "Some hold that “not according to the flesh” (2 Corinthians 5:16) rules out a bodily return, and that Christ's coming is his life made manifest in believers.",
+   "conclusion": "Acts 1:11 promises both who and how: this same Jesus, coming in the same way. His indwelling now is the firstfruits of his appearing, not a replacement for it.",
+   "caution": "Partial preterism and the historic creeds confess a future, bodily return of Christ; denying it is the full-preterist position."
+  },
+  {
    "id": "one-day-not-two",
    "topics": [
     "olivet",
